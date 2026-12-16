@@ -1,6 +1,6 @@
 # Open Source 2FAS for Android
 
-This is the official Android app for the Open Source 2FAS project.
+This is not the official Android app for the Open Source 2FAS project. This is a fork
 
 ## What is 2FAS?
 
